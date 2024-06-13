@@ -1,0 +1,1 @@
+Panduan ini dibuat oleh [Globalweb.id](https://globalweb.id/)
