@@ -1,1 +1,1 @@
-Panduan ini dibuat oleh [Globalweb.id](https://globalweb.id/)
+Panduan ini dibuat oleh [Globalweb.id](https://globalweb.id/) untuk mempermudah pengelola website dalam menggunakan fitur website.
