@@ -1,6 +1,6 @@
 ## PANDUAN ADMIN WEB
 
-### MODUL ADMIN WEB
+### Modul Admin Web
 - [[Dasbor]]
 - [[Profil Kwarcab]]
 - [[Logo Saka]]
